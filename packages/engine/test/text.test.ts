@@ -4,7 +4,11 @@ import {
   editDistance,
   fuzzyPrefixEnd,
   fuzzyWordEquals,
+  hasInternalSentenceBreak,
+  hasRepeatedTokenRun,
   hasTerminalPunctuation,
+  isMostlyUppercase,
+  looksLikeGibberishWord,
   normalizeWord,
   startsCapitalized,
   startsWithFuzzy,
@@ -83,6 +87,38 @@ describe('mechanics checks', () => {
     expect(startsCapitalized('  "The dog"')).toBe(true);
     expect(startsCapitalized('the dog')).toBe(false);
     expect(startsCapitalized('123')).toBe(false);
+  });
+});
+
+describe('gibberish heuristics', () => {
+  it('flags keyboard mash, numbers, and letter-stretching', () => {
+    for (const junk of ['qwrtpsd', 'asdfghjkl', '123', '!!!', 'sooooo', 'xxxxxxxxxxxxxxxxxxxxxxx']) {
+      expect(looksLikeGibberishWord(junk), junk).toBe(true);
+    }
+  });
+
+  it('accepts real words, typos, and vowel-light words', () => {
+    for (const word of ['because', 'wether', 'teribble', 'rhythm', 'dry', 'strengths', "don't"]) {
+      expect(looksLikeGibberishWord(word), word).toBe(false);
+    }
+  });
+
+  it('detects repeated token runs of three or more', () => {
+    expect(hasRepeatedTokenRun(['rain', 'rain', 'rain'])).toBe(true);
+    expect(hasRepeatedTokenRun(['very', 'very', 'hard'])).toBe(false);
+  });
+
+  it('detects internal sentence breaks but forgives title abbreviations', () => {
+    expect(hasInternalSentenceBreak('It rained. We left.')).toBe(true);
+    expect(hasInternalSentenceBreak('It rained! We left.')).toBe(true);
+    expect(hasInternalSentenceBreak('Mr. Ortega found a hole in the net.')).toBe(false);
+    expect(hasInternalSentenceBreak('It rained all day.')).toBe(false);
+  });
+
+  it('detects shouting only past a minimum length', () => {
+    expect(isMostlyUppercase('IT RAINED REALLY HARD')).toBe(true);
+    expect(isMostlyUppercase('It rained really hard')).toBe(false);
+    expect(isMostlyUppercase('OK')).toBe(false); // too short to judge
   });
 });
 

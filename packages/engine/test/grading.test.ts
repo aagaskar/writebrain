@@ -77,6 +77,61 @@ describe('gradeBecauseButSoSentence', () => {
     expect(checkById(r, 'completion-new-idea')?.passed).toBe(false);
   });
 
+  it('rejects keyboard mash in the completion', () => {
+    for (const bad of [
+      'The soccer game was canceled because asdf jkl qwerty.',
+      'The soccer game was canceled because zzzzz happened today.',
+      'The soccer game was canceled because 123 456 789.',
+      'The soccer game was canceled because thngs wnt bdly wrng.',
+    ]) {
+      const r = grade(bad);
+      expect(r.verdict, bad).toBe('incorrect');
+      expect(checkById(r, 'real-words')?.passed, bad).toBe(false);
+    }
+  });
+
+  it('still tolerates ordinary misspellings in the completion', () => {
+    const r = grade('The soccer game was canceled because the wether got teribble.');
+    expect(checkById(r, 'real-words')?.passed).toBe(true);
+    expect(r.verdict).toBe('correct');
+  });
+
+  it('rejects the same word repeated over and over', () => {
+    const r = grade('The soccer game was canceled because rain rain rain fell.');
+    expect(r.verdict).toBe('incorrect');
+    expect(checkById(r, 'no-repeats')?.passed).toBe(false);
+    // twice in a row stays legal ("had had", "very very")
+    const ok = grade('The soccer game was canceled because it rained very very hard.');
+    expect(checkById(ok, 'no-repeats')?.passed).toBe(true);
+  });
+
+  it('rejects single-letter padding as a completion', () => {
+    const r = grade('The soccer game was canceled because a b c d.');
+    expect(r.verdict).toBe('incorrect');
+    expect(checkById(r, 'completion-substance')?.passed).toBe(false);
+  });
+
+  it('requires one sentence, not several', () => {
+    const r = grade('The soccer game was canceled because of rain. It was sad. Very sad.');
+    expect(r.verdict).toBe('incorrect');
+    expect(checkById(r, 'one-sentence')?.passed).toBe(false);
+  });
+
+  it('does not mistake title abbreviations for sentence breaks', () => {
+    const r = grade('The soccer game was canceled because Mr. Ortega found a hole in the net.');
+    expect(checkById(r, 'one-sentence')?.passed).toBe(true);
+    expect(r.verdict).toBe('correct');
+  });
+
+  it('rejects all-caps shouting', () => {
+    const r = grade('The soccer game was canceled because IT RAINED REALLY HARD TODAY.');
+    expect(r.verdict).toBe('incorrect');
+    expect(checkById(r, 'no-shouting')?.passed).toBe(false);
+    // normal capitalization with a proper noun is fine
+    const ok = grade('The soccer game was canceled because Hurricane Ida hit the coast.');
+    expect(checkById(ok, 'no-shouting')?.passed).toBe(true);
+  });
+
   it('requires a capital letter and terminal punctuation', () => {
     const lower = gradeBecauseButSoSentence(
       'the soccer game was canceled',

@@ -13,6 +13,12 @@
  *                         misspelling tolerance — it's the target construct)
  *   completion-present    at least `minCompletionWords` words after it
  *   completion-new-idea   the completion isn't just the stem restated
+ *   real-words            completion words look like attempted English, not
+ *                         keyboard mash ("asdf jkl") — lenient on typos
+ *   no-repeats            not the same word three-plus times in a row
+ *   completion-substance  a few real letters, not "a b." padding
+ *   one-sentence          no sentence boundary before the end
+ *   no-shouting           not mostly capital letters
  *   capitalized           the sentence starts with a capital letter
  *   terminal-punctuation  the sentence ends with . ! ?
  *
@@ -34,7 +40,11 @@ import type {
 } from '../types.js';
 import {
   fuzzyPrefixEnd,
+  hasInternalSentenceBreak,
+  hasRepeatedTokenRun,
   hasTerminalPunctuation,
+  isMostlyUppercase,
+  looksLikeGibberishWord,
   normalizeWord,
   startsCapitalized,
   tokenize,
@@ -129,7 +139,64 @@ export function gradeBecauseButSoSentence(
         ? {}
         : { message: `After “${conjunction}”, say something new — don't repeat the first part.` }),
     });
+
+    // 4b. The completion has to look like real words…
+    const junk = completionTokens.filter(looksLikeGibberishWord);
+    checks.push({
+      id: 'real-words',
+      passed: junk.length === 0,
+      ...(junk.length === 0
+        ? {}
+        : {
+            message: `“${junk.slice(0, 3).join('”, “')}” ${junk.length === 1 ? "doesn't" : "don't"} look like real words. Read your sentence out loud — would it make sense to a friend?`,
+          }),
+    });
+
+    // …not the same word over and over…
+    const noSalad = !hasRepeatedTokenRun(completionTokens);
+    checks.push({
+      id: 'no-repeats',
+      passed: noSalad,
+      ...(noSalad
+        ? {}
+        : { message: 'You wrote the same word several times in a row. Say your idea with different words.' }),
+    });
+
+    // …and have some substance: not just single letters strung together.
+    const completionLetters = completionTokens.join('').replace(/[^\p{L}]/gu, '');
+    const longestWord = Math.max(...completionTokens.map((t) => t.length));
+    const substantial = completionLetters.length >= 5 && longestWord >= 3;
+    checks.push({
+      id: 'completion-substance',
+      passed: substantial,
+      ...(substantial
+        ? {}
+        : { message: `After “${conjunction}”, add a real idea — a few honest words, not letters.` }),
+    });
   }
+
+  // 4c. One sentence, not several.
+  const oneSentence = !hasInternalSentenceBreak(text);
+  checks.push({
+    id: 'one-sentence',
+    passed: oneSentence,
+    ...(oneSentence
+      ? {}
+      : { message: `Make it ONE sentence: the part you were given, then “${conjunction}”, then your idea.` }),
+  });
+
+  // 4d. No shouting. Judged on the kid's own contribution (the completion)
+  // so the prescribed stem can't dilute the ratio; falls back to the whole
+  // text when the sentence never got as far as a valid completion.
+  const rawWords = text.split(/\s+/).filter((w) => w.length > 0);
+  const completionRaw =
+    kernelOk && conjunctionOk ? rawWords.slice(kernelEnd + 1).join(' ') : text;
+  const calm = !isMostlyUppercase(completionRaw);
+  checks.push({
+    id: 'no-shouting',
+    passed: calm,
+    ...(calm ? {} : { message: 'Easy on the caps lock — sentences only capitalize the first word and names.' }),
+  });
 
   // 5. Mechanics.
   const capOk = startsCapitalized(text);

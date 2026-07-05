@@ -95,6 +95,58 @@ export function startsCapitalized(text: string): boolean {
   return ch === ch.toUpperCase() && ch !== ch.toLowerCase();
 }
 
+const VOWELS = /[aeiouy]/;
+
+/**
+ * Heuristic keyboard-mash detector for a single normalized token. Lenient by
+ * design — misspellings must survive; only strings that don't look like an
+ * attempt at an English word should trip it:
+ *  - no letters at all ("123", "???")
+ *  - 3+ letters with no vowel (a/e/i/o/u/y)
+ *  - a run of 6+ consonants ("asdfghjkl")
+ *  - the same character 4+ times in a row ("sooooo")
+ *  - implausibly long (> 20 chars)
+ */
+export function looksLikeGibberishWord(token: string): boolean {
+  const t = token.toLowerCase();
+  if (t.length > 20) return true;
+  const letters = t.replace(/[^a-z]/g, '');
+  if (letters.length === 0) return true;
+  if (letters.length >= 3 && !VOWELS.test(letters)) return true;
+  if (/[^aeiouy]{6,}/.test(letters)) return true;
+  if (/(.)\1{3,}/.test(t)) return true;
+  return false;
+}
+
+/** True when a token appears `runLength`+ times in a row ("so so so"). */
+export function hasRepeatedTokenRun(tokens: readonly string[], runLength = 3): boolean {
+  let run = 1;
+  for (let i = 1; i < tokens.length; i++) {
+    run = tokens[i] === tokens[i - 1] ? run + 1 : 1;
+    if (run >= runLength) return true;
+  }
+  return false;
+}
+
+const ABBREVIATIONS = /\b(Mr|Mrs|Ms|Dr|Prof|St|Mt|Ave|Jr|Sr)\./g;
+
+/** True when the text contains a sentence boundary before its end — i.e. it
+ * is two or more sentences, not one. Common title abbreviations (Mr., Dr.)
+ * are not counted as boundaries. */
+export function hasInternalSentenceBreak(text: string): boolean {
+  const cleaned = text.trim().replace(ABBREVIATIONS, '$1');
+  return /[.!?]["'”’)]*\s+["'“‘(]*\p{Lu}/u.test(cleaned);
+}
+
+/** True when the text reads as shouting: mostly capital letters. Requires a
+ * minimum number of letters so short answers and acronyms don't trip it. */
+export function isMostlyUppercase(text: string, minLetters = 8): boolean {
+  const letters = text.replace(/[^\p{L}]/gu, '');
+  if (letters.length < minLetters) return false;
+  const upper = letters.replace(/[^\p{Lu}]/gu, '');
+  return upper.length / letters.length >= 0.6;
+}
+
 /** Fraction of `a`'s tokens that also appear in `b` (multiset-insensitive). */
 export function tokenOverlap(a: string[], b: string[]): number {
   if (a.length === 0) return 0;
