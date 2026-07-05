@@ -1,0 +1,19 @@
+{
+  "name": "writebrain",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local-first webapp teaching writing to kids in grades 3-8 via evidence-based explicit writing instruction",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm run test --workspace=@writebrain/engine",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build --workspace=@writebrain/engine && npm run build --workspace=@writebrain/web",
+    "dev": "npm run dev --workspace=@writebrain/web"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

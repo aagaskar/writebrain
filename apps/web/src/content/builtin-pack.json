@@ -1,0 +1,1104 @@
+{
+  "packFormatVersion": 1,
+  "id": "builtin-core-v1",
+  "title": "Core practice pack",
+  "description": "Built-in because/but/so exercises for all three bands, plus recognition items for the early sentence skills.",
+  "language": "en",
+  "source": "built-in",
+  "items": [
+    {
+      "id": "bbs-34-w1",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "3-4",
+      "phase": "worked",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "worked",
+        "stem": "The dog barked all night",
+        "conjunction": "because",
+        "steps": [
+          {
+            "text": "Read the sentence part: “The dog barked all night”. It tells what happened, but not WHY it happened."
+          },
+          {
+            "text": "The word “because” answers the question WHY. So we ask ourselves: why would a dog bark all night?",
+            "selfExplanation": {
+              "prompt": "What question does “because” answer?",
+              "choices": ["Why?", "When?", "Who?"],
+              "correctIndex": 0,
+              "explanation": "“Because” gives a reason — it answers WHY something happened."
+            }
+          },
+          {
+            "text": "A raccoon in the yard would make a dog bark. So we write: “The dog barked all night because a raccoon kept crossing the yard.”",
+            "selfExplanation": {
+              "prompt": "Why does “a raccoon kept crossing the yard” work after “because”?",
+              "choices": [
+                "It gives a reason for the barking",
+                "It tells what the dog did next",
+                "It repeats the first part again"
+              ],
+              "correctIndex": 0,
+              "explanation": "The words after “because” must give the reason the first part happened."
+            }
+          }
+        ],
+        "exemplar": "The dog barked all night because a raccoon kept crossing the yard."
+      }
+    },
+    {
+      "id": "bbs-34-w2",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "3-4",
+      "phase": "worked",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "worked",
+        "stem": "Maya wanted to play outside",
+        "conjunction": "but",
+        "steps": [
+          {
+            "text": "Read the sentence part: “Maya wanted to play outside”. We know what Maya wanted."
+          },
+          {
+            "text": "The word “but” adds a surprise or a problem — something that gets in the way of the first part.",
+            "selfExplanation": {
+              "prompt": "What kind of idea does “but” add?",
+              "choices": [
+                "A surprise or problem that goes against the first part",
+                "A reason the first part happened",
+                "The time when it happened"
+              ],
+              "correctIndex": 0,
+              "explanation": "“But” signals a twist — the second part pushes against the first part."
+            }
+          },
+          {
+            "text": "What could get in the way of playing outside? Rain! We write: “Maya wanted to play outside, but rain poured down all afternoon.”",
+            "selfExplanation": {
+              "prompt": "Why is “rain poured down all afternoon” a good ending here?",
+              "choices": [
+                "It is a problem that blocks what Maya wanted",
+                "It explains why Maya likes rain",
+                "It tells what Maya wanted"
+              ],
+              "correctIndex": 0,
+              "explanation": "After “but”, the idea should push against the first part — rain blocks outside play."
+            }
+          }
+        ],
+        "exemplar": "Maya wanted to play outside, but rain poured down all afternoon."
+      }
+    },
+    {
+      "id": "bbs-34-f1",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "3-4",
+      "phase": "faded",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "faded",
+        "stem": "The class cheered",
+        "conjunction": "because",
+        "hint": "“Because” gives a reason. What good news would make a class cheer?",
+        "starter": "The class cheered because",
+        "exemplar": "The class cheered because the field trip was finally announced."
+      }
+    },
+    {
+      "id": "bbs-34-f2",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "3-4",
+      "phase": "faded",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "faded",
+        "stem": "Sam practiced kicking every day",
+        "conjunction": "but",
+        "hint": "“But” adds a twist. What could go wrong even after all that practice?",
+        "starter": "Sam practiced kicking every day, but",
+        "exemplar": "Sam practiced kicking every day, but he still missed the first goal of the season."
+      }
+    },
+    {
+      "id": "bbs-34-f3",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "3-4",
+      "phase": "faded",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "faded",
+        "stem": "The snow kept falling all morning",
+        "conjunction": "so",
+        "hint": "“So” tells what happened as a result. What would people do after all that snow?",
+        "starter": "The snow kept falling all morning so",
+        "exemplar": "The snow kept falling all morning so school let out two hours early."
+      }
+    },
+    {
+      "id": "bbs-34-i1",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "3-4",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "The lunchroom was extra loud today",
+        "conjunction": "because",
+        "exemplar": "The lunchroom was extra loud today because the whole school ate at the same time."
+      }
+    },
+    {
+      "id": "bbs-34-i2",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "3-4",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "Jaden forgot his library book",
+        "conjunction": "so",
+        "exemplar": "Jaden forgot his library book so he could not check out a new one."
+      }
+    },
+    {
+      "id": "bbs-34-i3",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "3-4",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "The kitten climbed the curtains",
+        "conjunction": "but",
+        "exemplar": "The kitten climbed the curtains, but it was too scared to climb back down."
+      }
+    },
+    {
+      "id": "bbs-34-i4",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "3-4",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "Nia saved her allowance for a month",
+        "conjunction": "so",
+        "exemplar": "Nia saved her allowance for a month so she could buy the big set of markers."
+      }
+    },
+    {
+      "id": "bbs-34-i5",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "3-4",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "The bike tire went flat",
+        "conjunction": "because",
+        "exemplar": "The bike tire went flat because a thorn was stuck deep in the rubber."
+      }
+    },
+    {
+      "id": "bbs-34-i6",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "3-4",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "Grandpa planted tomatoes in the spring",
+        "conjunction": "but",
+        "exemplar": "Grandpa planted tomatoes in the spring, but the squirrels ate every single one."
+      }
+    },
+    {
+      "id": "bbs-34-r1",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "3-4",
+      "phase": "recognition",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "recognition",
+        "prompt": "Which ending best completes the sentence? “We packed umbrellas because …”",
+        "choices": [
+          "rain was in the forecast",
+          "the sun stayed out all day",
+          "we forgot them at home"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "bbs-34-r2",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "3-4",
+      "phase": "recognition",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "recognition",
+        "prompt": "Which ending best completes the sentence? “The popsicle melted fast, so …”",
+        "choices": [
+          "I ate it before it dripped everywhere",
+          "it was frozen solid",
+          "popsicles come in many flavors"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "bbs-56-w1",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "5-6",
+      "phase": "worked",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "worked",
+        "stem": "The science fair was postponed",
+        "conjunction": "because",
+        "steps": [
+          {
+            "text": "Read the sentence part: “The science fair was postponed”. Something happened — but the sentence doesn't tell us the reason yet."
+          },
+          {
+            "text": "“Because” answers WHY. Ask: what would force a school to postpone a science fair?",
+            "selfExplanation": {
+              "prompt": "The words after “because” should tell us…",
+              "choices": [
+                "the reason the fair was postponed",
+                "what students did instead",
+                "when the fair was first scheduled"
+              ],
+              "correctIndex": 0,
+              "explanation": "“Because” introduces the reason for the first part of the sentence."
+            }
+          },
+          {
+            "text": "A power outage would do it. Full sentence: “The science fair was postponed because a storm knocked out power to the gym.”",
+            "selfExplanation": {
+              "prompt": "Why can't we write “The science fair was postponed because it was postponed”?",
+              "choices": [
+                "It repeats the first part instead of giving a reason",
+                "It is too short to be a sentence",
+                "“Because” never follows “postponed”"
+              ],
+              "correctIndex": 0,
+              "explanation": "The completion must add a NEW idea — the reason — not restate what we already know."
+            }
+          }
+        ],
+        "exemplar": "The science fair was postponed because a storm knocked out power to the gym."
+      }
+    },
+    {
+      "id": "bbs-56-w2",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "5-6",
+      "phase": "worked",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "worked",
+        "stem": "The trail looked easy on the map",
+        "conjunction": "but",
+        "steps": [
+          {
+            "text": "Read the sentence part: “The trail looked easy on the map”. Notice the word “looked” — it hints that reality might be different."
+          },
+          {
+            "text": "“But” sets up a contrast: the second part should push against the first.",
+            "selfExplanation": {
+              "prompt": "Which ending creates a real contrast with “looked easy”?",
+              "choices": [
+                "it climbed straight up a rocky ridge",
+                "it was easy the whole way",
+                "maps show trails with dotted lines"
+              ],
+              "correctIndex": 0,
+              "explanation": "A contrast goes against the expectation — an easy-looking trail turning out steep."
+            }
+          },
+          {
+            "text": "Full sentence: “The trail looked easy on the map, but it climbed straight up a rocky ridge.”",
+            "selfExplanation": {
+              "prompt": "What does the comma before “but” do?",
+              "choices": [
+                "It separates the two complete thoughts being joined",
+                "It shows the sentence is a question",
+                "Nothing — commas are optional decorations"
+              ],
+              "correctIndex": 0,
+              "explanation": "When “but” joins two complete thoughts, writers usually put a comma before it."
+            }
+          }
+        ],
+        "exemplar": "The trail looked easy on the map, but it climbed straight up a rocky ridge."
+      }
+    },
+    {
+      "id": "bbs-56-f1",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "5-6",
+      "phase": "faded",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "faded",
+        "stem": "The robotics team stayed after school",
+        "conjunction": "because",
+        "hint": "Give the reason. What deadline or problem would keep a robotics team late?",
+        "starter": "The robotics team stayed after school because",
+        "exemplar": "The robotics team stayed after school because the regional competition was only three days away."
+      }
+    },
+    {
+      "id": "bbs-56-f2",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "5-6",
+      "phase": "faded",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "faded",
+        "stem": "Priya rehearsed her lines every evening",
+        "conjunction": "but",
+        "hint": "Add a twist. What could still go wrong on opening night?",
+        "starter": "Priya rehearsed her lines every evening, but",
+        "exemplar": "Priya rehearsed her lines every evening, but her mind went blank the moment the curtain rose."
+      }
+    },
+    {
+      "id": "bbs-56-f3",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "5-6",
+      "phase": "faded",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "faded",
+        "stem": "The river rose over its banks",
+        "conjunction": "so",
+        "hint": "Give the result. What would people or the town have to do?",
+        "starter": "The river rose over its banks so",
+        "exemplar": "The river rose over its banks so the town closed the low bridge until the water dropped."
+      }
+    },
+    {
+      "id": "bbs-56-i1",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "5-6",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "The campsite was silent by nine",
+        "conjunction": "because",
+        "exemplar": "The campsite was silent by nine because the long hike had worn everyone out."
+      }
+    },
+    {
+      "id": "bbs-56-i2",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "5-6",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "Marcus trained for the tryouts all summer",
+        "conjunction": "so",
+        "exemplar": "Marcus trained for the tryouts all summer so he felt calm when the coach called his name."
+      }
+    },
+    {
+      "id": "bbs-56-i3",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "5-6",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "The library added a new graphic novel shelf",
+        "conjunction": "but",
+        "exemplar": "The library added a new graphic novel shelf, but every book was checked out by Friday."
+      }
+    },
+    {
+      "id": "bbs-56-i4",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "5-6",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "The power went out during the storm",
+        "conjunction": "so",
+        "exemplar": "The power went out during the storm so we played board games by flashlight."
+      }
+    },
+    {
+      "id": "bbs-56-i5",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "5-6",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "The recipe looked simple in the video",
+        "conjunction": "but",
+        "exemplar": "The recipe looked simple in the video, but our kitchen ended up coated in flour."
+      }
+    },
+    {
+      "id": "bbs-56-i6",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "5-6",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "The class garden doubled in size this year",
+        "conjunction": "because",
+        "exemplar": "The class garden doubled in size this year because two more classes joined the project."
+      }
+    },
+    {
+      "id": "bbs-56-r1",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "5-6",
+      "phase": "recognition",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "recognition",
+        "prompt": "Which ending best completes the sentence? “The team practiced every morning because …”",
+        "choices": [
+          "the championship was only two weeks away",
+          "they lost interest in the sport",
+          "mornings are part of every day"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "bbs-56-r2",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "5-6",
+      "phase": "recognition",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "recognition",
+        "prompt": "Which ending best completes the sentence? “The museum was free on Sundays, but …”",
+        "choices": [
+          "the line stretched around the block",
+          "it did not cost anything that day",
+          "museums display old objects"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "bbs-78-w1",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "7-8",
+      "phase": "worked",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "worked",
+        "stem": "The city council delayed the vote",
+        "conjunction": "because",
+        "steps": [
+          {
+            "text": "Read the sentence part: “The city council delayed the vote”. A reader immediately wonders what caused the delay."
+          },
+          {
+            "text": "“Because” commits you to supplying a cause. A strong completion names a specific, plausible cause — not a vague one.",
+            "selfExplanation": {
+              "prompt": "Which completion gives the most specific cause?",
+              "choices": [
+                "residents demanded a public hearing on the new budget",
+                "some things happened that mattered",
+                "voting is an important civic process"
+              ],
+              "correctIndex": 0,
+              "explanation": "A precise cause (who demanded what) informs the reader; vague phrases explain nothing."
+            }
+          },
+          {
+            "text": "Full sentence: “The city council delayed the vote because residents demanded a public hearing on the new budget.” Notice the completion could stand alone as its own sentence — “because” welds a full clause to the first one.",
+            "selfExplanation": {
+              "prompt": "What kind of word group follows “because” here?",
+              "choices": [
+                "A complete clause with its own subject and verb",
+                "A single adjective",
+                "A list of nouns"
+              ],
+              "correctIndex": 0,
+              "explanation": "“Because” joins a full clause — subject (“residents”) plus verb (“demanded”) — to the main sentence."
+            }
+          }
+        ],
+        "exemplar": "The city council delayed the vote because residents demanded a public hearing on the new budget."
+      }
+    },
+    {
+      "id": "bbs-78-w2",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "7-8",
+      "phase": "worked",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "worked",
+        "stem": "The experiment produced consistent data",
+        "conjunction": "but",
+        "steps": [
+          {
+            "text": "Read the sentence part: “The experiment produced consistent data”. That sounds like success — which makes it a perfect setup for a complication."
+          },
+          {
+            "text": "“But” signals that the second clause will qualify or undercut the first. In science writing, this is how limitations are introduced.",
+            "selfExplanation": {
+              "prompt": "Which completion genuinely qualifies the good news?",
+              "choices": [
+                "the sample size was too small to draw firm conclusions",
+                "the data was consistent every single time",
+                "experiments require careful procedures"
+              ],
+              "correctIndex": 0,
+              "explanation": "A true contrast limits or complicates the first clause; restating it or stating a generality does not."
+            }
+          },
+          {
+            "text": "Full sentence: “The experiment produced consistent data, but the sample size was too small to draw firm conclusions.”",
+            "selfExplanation": {
+              "prompt": "Why is this sentence more useful to a reader than the first clause alone?",
+              "choices": [
+                "It tells both what succeeded and what limits that success",
+                "It is longer, and longer sentences are always better",
+                "It avoids mentioning the experiment twice"
+              ],
+              "correctIndex": 0,
+              "explanation": "Joining the claim and its limitation in one sentence shows the full picture at a glance."
+            }
+          }
+        ],
+        "exemplar": "The experiment produced consistent data, but the sample size was too small to draw firm conclusions."
+      }
+    },
+    {
+      "id": "bbs-78-f1",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "7-8",
+      "phase": "faded",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "faded",
+        "stem": "The debate team requested extra practice rounds",
+        "conjunction": "because",
+        "hint": "Supply a specific cause — what upcoming challenge or weakness would justify extra rounds?",
+        "starter": "The debate team requested extra practice rounds because",
+        "exemplar": "The debate team requested extra practice rounds because the state tournament introduced a new argument format."
+      }
+    },
+    {
+      "id": "bbs-78-f2",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "7-8",
+      "phase": "faded",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "faded",
+        "stem": "The documentary won several awards",
+        "conjunction": "but",
+        "hint": "Qualify the success — what criticism, gap, or complication could follow?",
+        "starter": "The documentary won several awards, but",
+        "exemplar": "The documentary won several awards, but critics questioned how selectively it presented the evidence."
+      }
+    },
+    {
+      "id": "bbs-78-f3",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "7-8",
+      "phase": "faded",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "faded",
+        "stem": "Volunteer sign-ups tripled after the flood",
+        "conjunction": "so",
+        "hint": "State the consequence — what did organizers have to do with so many volunteers?",
+        "starter": "Volunteer sign-ups tripled after the flood so",
+        "exemplar": "Volunteer sign-ups tripled after the flood so the relief center added a second training session each week."
+      }
+    },
+    {
+      "id": "bbs-78-i1",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "7-8",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "The school switched to reusable trays",
+        "conjunction": "because",
+        "exemplar": "The school switched to reusable trays because the cafeteria was sending forty bags of trash to the landfill daily."
+      }
+    },
+    {
+      "id": "bbs-78-i2",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "7-8",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "The telescope finally cleared its fogged lens",
+        "conjunction": "so",
+        "exemplar": "The telescope finally cleared its fogged lens so the astronomy club could photograph the lunar eclipse."
+      }
+    },
+    {
+      "id": "bbs-78-i3",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "7-8",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "The ancient bridge survived the earthquake",
+        "conjunction": "but",
+        "exemplar": "The ancient bridge survived the earthquake, but engineers closed it anyway until every arch could be inspected."
+      }
+    },
+    {
+      "id": "bbs-78-i4",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "7-8",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "The internship application required two essays",
+        "conjunction": "so",
+        "exemplar": "The internship application required two essays so Dana started drafting a full month before the deadline."
+      }
+    },
+    {
+      "id": "bbs-78-i5",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "7-8",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "The candidate promised to fix the aging water system",
+        "conjunction": "but",
+        "exemplar": "The candidate promised to fix the aging water system, but the budget she proposed never mentioned it."
+      }
+    },
+    {
+      "id": "bbs-78-i6",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "7-8",
+      "phase": "independent",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "independent",
+        "stem": "Attendance at the coding club doubled",
+        "conjunction": "because",
+        "exemplar": "Attendance at the coding club doubled because the new game-design unit drew students who had never programmed."
+      }
+    },
+    {
+      "id": "bbs-78-r1",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "7-8",
+      "phase": "recognition",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "recognition",
+        "prompt": "Which ending best completes the sentence? “The city expanded the bike lane network because …”",
+        "choices": [
+          "traffic studies showed most downtown trips were under two miles",
+          "bike lanes are painted a bright green color",
+          "the network was expanded across the city"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "bbs-78-r2",
+      "skillId": "because-but-so",
+      "type": "because-but-so",
+      "band": "7-8",
+      "phase": "recognition",
+      "data": {
+        "kind": "because-but-so",
+        "phase": "recognition",
+        "prompt": "Which ending best completes the sentence? “The novel was assigned in three classes, so …”",
+        "choices": [
+          "the library ordered a dozen extra copies",
+          "it had an interesting plot",
+          "novels are longer than short stories"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "svf-34-r1",
+      "skillId": "sentence-vs-fragment",
+      "type": "sentence-vs-fragment",
+      "band": "3-4",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Which one is a complete sentence?",
+        "choices": [
+          "Running down the hall.",
+          "The bell rang loudly.",
+          "After lunch on Tuesday."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "svf-34-r2",
+      "skillId": "sentence-vs-fragment",
+      "type": "sentence-vs-fragment",
+      "band": "3-4",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Which one is a fragment — NOT a complete sentence?",
+        "choices": [
+          "My brother lost a tooth.",
+          "The bus stopped at the corner.",
+          "Under the big slide."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "svf-56-r1",
+      "skillId": "sentence-vs-fragment",
+      "type": "sentence-vs-fragment",
+      "band": "5-6",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Which one is a complete sentence?",
+        "choices": [
+          "Because the experiment failed twice.",
+          "The coach posted the final roster.",
+          "Hoping for a snow day tomorrow."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "svf-56-r2",
+      "skillId": "sentence-vs-fragment",
+      "type": "sentence-vs-fragment",
+      "band": "5-6",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Which one is a fragment — NOT a complete sentence?",
+        "choices": [
+          "The volcano model erupted on the first try.",
+          "While the rest of the class watched.",
+          "Ms. Alvarez recorded the whole thing."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "svf-78-r1",
+      "skillId": "sentence-vs-fragment",
+      "type": "sentence-vs-fragment",
+      "band": "7-8",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Which one is a complete sentence?",
+        "choices": [
+          "Although the museum extended its hours during the exhibit.",
+          "The committee approved the new recycling policy.",
+          "Considering the cost of the field trip and the distance."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "svf-78-r2",
+      "skillId": "sentence-vs-fragment",
+      "type": "sentence-vs-fragment",
+      "band": "7-8",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Which one is a fragment — NOT a complete sentence?",
+        "choices": [
+          "The editorial argued for later start times.",
+          "Which surprised nobody on the staff.",
+          "Readers flooded the paper with letters."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "uns-34-r1",
+      "skillId": "sentence-unscramble",
+      "type": "sentence-unscramble",
+      "band": "3-4",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Which word order makes a correct sentence from: “the / puppy / dug / a hole”?",
+        "choices": [
+          "The puppy dug a hole.",
+          "A hole the dug puppy.",
+          "Dug the a hole puppy."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "uns-34-r2",
+      "skillId": "sentence-unscramble",
+      "type": "sentence-unscramble",
+      "band": "3-4",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Which word order makes a correct sentence from: “ate / my sister / the last pancake”?",
+        "choices": [
+          "The last pancake my sister.",
+          "My sister ate the last pancake.",
+          "Ate the last pancake my sister the."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "uns-56-r1",
+      "skillId": "sentence-unscramble",
+      "type": "sentence-unscramble",
+      "band": "5-6",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Which word order makes a correct sentence from: “before the test / reviewed / our class / the hardest problems”?",
+        "choices": [
+          "Our class reviewed the hardest problems before the test.",
+          "The hardest problems our class before the test reviewed.",
+          "Reviewed before the test the hardest problems our class."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "uns-56-r2",
+      "skillId": "sentence-unscramble",
+      "type": "sentence-unscramble",
+      "band": "5-6",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Which word order makes a correct sentence from: “collected / after the storm / driftwood / the twins / along the shore”?",
+        "choices": [
+          "The twins driftwood collected along the shore after the storm the.",
+          "After the storm, the twins collected driftwood along the shore.",
+          "Along the shore the after storm collected the twins driftwood."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "uns-78-r1",
+      "skillId": "sentence-unscramble",
+      "type": "sentence-unscramble",
+      "band": "7-8",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Which arrangement makes a correct sentence from: “the librarian / a display / about local history / assembled / in the front hall”?",
+        "choices": [
+          "The librarian assembled a display about local history in the front hall.",
+          "A display assembled the librarian about local history in the front hall.",
+          "In the front hall about local history the librarian a display assembled."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "uns-78-r2",
+      "skillId": "sentence-unscramble",
+      "type": "sentence-unscramble",
+      "band": "7-8",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Which arrangement makes a correct sentence from: “despite the rain / the marathon / hundreds of runners / finished”?",
+        "choices": [
+          "The marathon finished despite the rain hundreds of runners.",
+          "Hundreds of runners finished the marathon despite the rain.",
+          "Despite the rain the finished marathon hundreds of runners."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "ker-34-r1",
+      "skillId": "kernel-expansion",
+      "type": "kernel-expansion",
+      "band": "3-4",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Start with “The dog barked.” Which sentence adds WHERE the dog barked?",
+        "choices": [
+          "The dog barked at the mail truck in the driveway.",
+          "The dog barked loudly.",
+          "The dog barked this morning."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "ker-34-r2",
+      "skillId": "kernel-expansion",
+      "type": "kernel-expansion",
+      "band": "3-4",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Start with “My sister laughed.” Which sentence adds WHEN she laughed?",
+        "choices": [
+          "My sister laughed during the movie.",
+          "My sister laughed in a silly way.",
+          "My sister laughed at the joke."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "ker-56-r1",
+      "skillId": "kernel-expansion",
+      "type": "kernel-expansion",
+      "band": "5-6",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Start with “The team celebrated.” Which sentence adds WHY they celebrated?",
+        "choices": [
+          "The team celebrated because their relay broke the school record.",
+          "The team celebrated in the gym after practice.",
+          "The team celebrated very loudly on Friday."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "ker-56-r2",
+      "skillId": "kernel-expansion",
+      "type": "kernel-expansion",
+      "band": "5-6",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Start with “The scientists worked.” Which sentence adds HOW they worked?",
+        "choices": [
+          "The scientists worked carefully, checking each measurement twice.",
+          "The scientists worked in the new lab building.",
+          "The scientists worked because the grant deadline was near."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "ker-78-r1",
+      "skillId": "kernel-expansion",
+      "type": "kernel-expansion",
+      "band": "7-8",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Start with “The reporter investigated.” Which sentence expands the kernel with WHAT and WHY?",
+        "choices": [
+          "The reporter investigated the missing funds because the audit raised questions.",
+          "The reporter investigated downtown yesterday afternoon.",
+          "The reporter investigated thoroughly and carefully."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "ker-78-r2",
+      "skillId": "kernel-expansion",
+      "type": "kernel-expansion",
+      "band": "7-8",
+      "phase": "recognition",
+      "data": {
+        "kind": "generic-recognition",
+        "phase": "recognition",
+        "prompt": "Start with “The orchestra rehearsed.” Which sentence expands the kernel with WHEN and WHERE?",
+        "choices": [
+          "The orchestra rehearsed every evening in the renovated auditorium.",
+          "The orchestra rehearsed a difficult symphony.",
+          "The orchestra rehearsed because the premiere was approaching."
+        ],
+        "correctIndex": 0
+      }
+    }
+  ]
+}
